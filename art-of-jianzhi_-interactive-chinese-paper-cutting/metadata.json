@@ -1,0 +1,7 @@
+{
+  "name": "Art of Jianzhi: Interactive Chinese Paper Cutting",
+  "description": "An elegant, interactive digital paper-cutting experience that lets you create traditional Chinese patterns using mouse 'scissors' with real-time symmetry and AI-powered template generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
